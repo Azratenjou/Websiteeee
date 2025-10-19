@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhoTech</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Jockey+One&family=Lilita+One&family=Comic+Neue&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <img src="assets/logo.png" alt="PhoTech Logo" class="main-logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#service">Services</a></li>
+                    <li><a href="#customize">Customize</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="landing-page">
+        <video autoplay muted loop>
+            <source src="assets/bg-video.mp4" type="video/mp4">
+        </video>
+
+        <img src="assets/cover1.png" alt="Cover 1" class="cover1">
+        <img src="assets/cover2.png" alt="Cover 2" class="cover2">
+
+        <div class="content">
+            <h1>Welcome to PhoTech</h1>
+            <p>Capture your moments. Customize your design. Express your story.</p>
+            <button onclick="document.getElementById('customize').scrollIntoView({behavior:'smooth'});">
+                Get Started
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            PhoTech is your creative space for custom photo templates and designs. 
+            We help you turn simple memories into personalized art with our easy-to-use tools.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="service">
+        <h2>Our Services</h2>
+        <p>
+            We offer digital photo editing, layout customization, and creative design templates 
+            to help you stand out in print or online.
+        </p>
+    </section>
+
+    <!-- Customize Section -->
+    <section id="customize" style="text-align:center; padding:40px;">
+        <h2>Customize Your Design</h2>
+
+        <form id="customizeForm">
+            <div>
+                <label for="sticker">Sticker URL:</label>
+                <input type="text" id="sticker" placeholder="Enter sticker image URL">
+                <button type="button" id="addSticker">Add Sticker</button>
+            </div>
+
+            <div>
+                <label for="customText">Custom Text:</label>
+                <input type="text" id="customText" placeholder="Enter your text">
+                <button type="button" id="addText">Add Text</button>
+            </div>
+
+            <div>
+                <label for="uploadImage">Upload Image:</label>
+                <input type="file" id="uploadImage" accept="image/*">
+            </div>
+
+            <canvas id="templateCanvas" width="500" height="400" style="border:1px solid white; margin-top:20px;"></canvas>
+
+            <div style="margin-top:20px;">
+                <label for="comments">Comments:</label><br>
+                <textarea id="comments" rows="4" cols="50" placeholder="Add your message or instructions"></textarea>
+            </div>
+
+            <button type="submit" style="margin-top:20px;">Submit Design</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="padding:40px; text-align:center;">
+        <h2>Contact Us</h2>
+        <p>Email: support@photech.com</p>
+        <p>Follow us on social media for updates and new features.</p>
+    </section>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
